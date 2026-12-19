@@ -85,7 +85,7 @@ function applyPromo() {
           </div>
         </section>
 
-        <RouterLink :to="ROUTES['Products & Services']" class="continue-shopping">
+        <RouterLink :to="ROUTES['ClientServices']" class="continue-shopping">
           ← Continue shopping
         </RouterLink>
       </div>

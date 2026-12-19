@@ -1,20 +1,20 @@
 export const ROUTES = {
   "ClientDashboard": "/clientarea",
-  "My Account": "/clientarea/account-details",
-  "Products & Services": "/clientarea/services",
-  "My Domains": "/clientarea/domains",
-  "Support Tickets": "/clientarea/support-tickets",
-  "My Invoices": "/clientarea/invoices",
-  "Affiliate Program": "/clientarea/affiliate-program",
+  "ClientAccountDetails": "/clientarea/account-details",
+  "ClientServices": "/clientarea/services",
+  "ClientDomains": "/clientarea/domains",
+  "SupportTickets": "/clientarea/support-tickets",
+  "ClientInvoices": "/clientarea/invoices",
+  "AffiliateProgram": "/clientarea/affiliate-program",
   "Announcements": "/clientarea/announcements",
-  "Email History": "/clientarea/emails",
-  "User Management": "/clientarea/user-management",
-  "Payment Methods": "/clientarea/payments",
-  "Contacts": "/clientarea/contacts",
-  "Account Security": "/clientarea/account-security",
-  "Your Cart": "/cart",
+  "ClientEmails": "/clientarea/emails",
+  "ClientUserManagement": "/clientarea/user-management",
+  "ClientPaymentMethods": "/clientarea/payments",
+  "ClientContacts": "/clientarea/contacts",
+  "ClientAccountSecurity": "/clientarea/account-security",
+  "Cart": "/cart",
   "Checkout": "/checkout",
-  "Order Confirmed": "/thank-you"
+  "OrderConfirmed": "/thank-you"
 } as const;
 
 export const ROUTE_TITLES: Record<string, string> =

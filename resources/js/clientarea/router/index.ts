@@ -83,7 +83,7 @@ const routes: RouteRecordRaw[] = [
   },
 
   {
-    path: ROUTES["Your Cart"],
+    path: ROUTES["Cart"],
     component: CommerceLayout,
     children: [
       {
@@ -107,7 +107,7 @@ const routes: RouteRecordRaw[] = [
   },
 
   {
-    path: ROUTES["Order Confirmed"],
+    path: ROUTES["OrderConfirmed"],
     component: CommerceLayout,
     children: [
       {

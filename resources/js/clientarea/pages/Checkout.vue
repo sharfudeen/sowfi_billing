@@ -27,7 +27,7 @@ const form = ref({
 });
 
 function placeOrder() {
-  router.push(ROUTES["Order Confirmed"]);
+  router.push(ROUTES["OrderConfirmed"]);
 }
 </script>
 

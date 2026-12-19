@@ -30,7 +30,7 @@ const filtered = computed(() =>
     description="Manage your hosting plans, add-ons, and service lifecycle."
   >
     <template #action>
-      <RouterLink :to="ROUTES['Your Cart']" class="primary-button">
+      <RouterLink :to="ROUTES['Cart']" class="primary-button">
         + Order a new service
       </RouterLink>
     </template>

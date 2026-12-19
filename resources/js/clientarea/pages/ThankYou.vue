@@ -47,7 +47,7 @@ import { ROUTES } from "../constants/routes";
       </div>
 
       <div class="confirmation-actions">
-        <RouterLink :to="ROUTES['Products & Services']" class="primary-button">
+        <RouterLink :to="ROUTES['ClientServices']" class="primary-button">
           View my services →
         </RouterLink>
         <RouterLink :to="ROUTES['ClientDashboard']" class="secondary-button">
@@ -58,7 +58,7 @@ import { ROUTES } from "../constants/routes";
 
     <div class="confirmation-help">
       Need help with your order?
-      <RouterLink :to="ROUTES['Support Tickets']">Contact support</RouterLink>
+      <RouterLink :to="ROUTES['SupportTickets']">Contact support</RouterLink>
     </div>
   </div>
 </template>

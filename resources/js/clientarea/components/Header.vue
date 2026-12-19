@@ -10,42 +10,42 @@ const open = ref<string | null>(null);
 
 const primaryNav = [
   { label: "Client Area", path: ROUTES["ClientDashboard"] },
-  { label: "Services", path: ROUTES["Products & Services"] },
+  { label: "Services", path: ROUTES["ClientServices"] },
   {
     label: "Domains",
-    path: ROUTES["My Domains"],
+    path: ROUTES["ClientDomains"],
     items: [
-      ["My Domains", ROUTES["My Domains"]],
-      ["Domain Renewals", ROUTES["My Domains"]],
-      ["Transfer Domain", ROUTES["My Domains"]]
+      ["My Domains", ROUTES["ClientDomains"]],
+      ["Domain Renewals", ROUTES["ClientDomains"]],
+      ["Transfer Domain", ROUTES["ClientDomains"]]
     ]
   },
   {
     label: "Billing",
-    path: ROUTES["My Invoices"],
+    path: ROUTES["ClientInvoices"],
     items: [
-      ["My Invoices", ROUTES["My Invoices"]],
-      ["Payment Methods", ROUTES["Payment Methods"]]
+      ["My Invoices", ROUTES["ClientInvoices"]],
+      ["Payment Methods", ROUTES["ClientPaymentMethods"]]
     ]
   },
   {
     label: "Support",
-    path: ROUTES["Support Tickets"],
+    path: ROUTES["SupportTickets"],
     items: [
-      ["Tickets", ROUTES["Support Tickets"]],
+      ["Tickets", ROUTES["SupportTickets"]],
       ["Announcements", ROUTES["Announcements"]]
     ]
   },
-  { label: "Affiliate Program", path: ROUTES["Affiliate Program"] }
+  { label: "Affiliate Program", path: ROUTES["AffiliateProgram"] }
 ];
 
 const profileLinks = [
-  ["My Account", ROUTES["My Account"], "contact"],
-  ["User Management", ROUTES["User Management"], "users"],
-  ["Account Security", ROUTES["Account Security"], "shield"],
-  ["Payment Methods", ROUTES["Payment Methods"], "card"],
-  ["Emails", ROUTES["Email History"], "mail"],
-  ["Contacts", ROUTES["Contacts"], "contact"]
+  ["My Account", ROUTES["ClientAccountDetails"], "contact"],
+  ["User Management", ROUTES["ClientUserManagement"], "users"],
+  ["Account Security", ROUTES["ClientAccountSecurity"], "shield"],
+  ["Payment Methods", ROUTES["ClientPaymentMethods"], "card"],
+  ["Emails", ROUTES["ClientEmails"], "mail"],
+  ["Contacts", ROUTES["ClientContacts"], "contact"]
 ] as const;
 </script>
 

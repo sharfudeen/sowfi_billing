@@ -9,7 +9,7 @@ const currentYear = new Date().getFullYear()
     <div class="footer-content">
       <div class="footer-left">
         <p>
-          © {{ currentYear }} YourApp. All rights reserved.
+          © {{ currentYear }} SowfiHost. All rights reserved.
         </p>
       </div>
 

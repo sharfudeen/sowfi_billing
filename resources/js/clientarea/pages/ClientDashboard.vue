@@ -7,10 +7,10 @@ import Icon from "../components/Icon.vue";
 
 
 const stats = [
-  { icon: "server", value: "03", label: "Active services", path: ROUTES["Products & Services"], tone: "violet" },
-  { icon: "globe", value: "07", label: "Active domains", path: ROUTES["My Domains"], tone: "blue" },
-  { icon: "invoice", value: "01", label: "Due invoice", path: ROUTES["My Invoices"], tone: "amber" },
-  { icon: "ticket", value: "02", label: "Open tickets", path: ROUTES["Support Tickets"], tone: "coral" }
+  { icon: "server", value: "03", label: "Active services", path: ROUTES["ClientServices"], tone: "violet" },
+  { icon: "globe", value: "07", label: "Active domains", path: ROUTES["ClientDomains"], tone: "blue" },
+  { icon: "invoice", value: "01", label: "Due invoice", path: ROUTES["ClientInvoices"], tone: "amber" },
+  { icon: "ticket", value: "02", label: "Open tickets", path: ROUTES["SupportTickets"], tone: "coral" }
 ];
 
 const services = [
@@ -32,7 +32,7 @@ const announcements = [
     description="Here’s what’s happening with your SowfiHost account today."
   >
     <template #action>
-      <RouterLink :to="ROUTES['Your Cart']" class="primary-button">
+      <RouterLink :to="ROUTES['Cart']" class="primary-button">
         <Icon name="plus" /> Order new service
       </RouterLink>
     </template>
@@ -62,7 +62,7 @@ const announcements = [
           <h2>Products & services</h2>
           <p>Your active hosting services</p>
         </div>
-        <RouterLink :to="ROUTES['Products & Services']">
+        <RouterLink :to="ROUTES['ClientServices']">
           View all <Icon name="arrow" />
         </RouterLink>
       </div>
@@ -91,7 +91,7 @@ const announcements = [
           <h2>Domains</h2>
           <p>Registration overview</p>
         </div>
-        <RouterLink :to="ROUTES['My Domains']">Manage →</RouterLink>
+        <RouterLink :to="ROUTES['ClientDomains']">Manage →</RouterLink>
       </div>
 
       <div class="donut-wrap">
@@ -111,7 +111,7 @@ const announcements = [
           <strong>pixelgrove.co expires in 12 days</strong>
           <span>Enable auto-renewal to keep it protected.</span>
         </div>
-        <RouterLink :to="ROUTES['My Domains']">Renew</RouterLink>
+        <RouterLink :to="ROUTES['ClientDomains']">Renew</RouterLink>
       </div>
     </section>
 
@@ -139,7 +139,7 @@ const announcements = [
       <h2>Share your experience</h2>
       <p>Your review helps independent businesses discover hosting they can trust.</p>
       <div class="stars">★★★★★</div>
-      <button>Leave a review <Icon name="external" /></button>
+      <a target="_blank" href="https://g.page/r/Cdy31CEMSMNbEBM/review" rel="noopener noreferrer"><button>Leave a review <Icon name="external" /></button></a>
     </section>
   </div>
 </template>

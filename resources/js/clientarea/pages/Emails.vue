@@ -23,7 +23,7 @@ const preferences = ref([
 <template>
   <PageHead
     title="Emails"
-    description="Review email history and decide what lands in your inbox."
+    description="Review emails and decide what lands in your inbox."
   />
 
   <div class="email-grid">

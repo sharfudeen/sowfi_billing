@@ -13,19 +13,19 @@ defineEmits<{
 
 const workspace = [
   ["Overview", ROUTES["ClientDashboard"], "home"],
-  ["Products & Services", ROUTES["Products & Services"], "server"],
-  ["Domains", ROUTES["My Domains"], "globe"],
-  ["Invoices", ROUTES["My Invoices"], "invoice"],
-  ["Support Tickets", ROUTES["Support Tickets"], "ticket"],
+  ["Products & Services", ROUTES["ClientServices"], "server"],
+  ["Domains", ROUTES["ClientDomains"], "globe"],
+  ["Invoices", ROUTES["ClientInvoices"], "invoice"],
+  ["Support Tickets", ROUTES["SupportTickets"], "ticket"],
   ["Announcements", ROUTES["Announcements"], "megaphone"],
-  ["Affiliate Program", ROUTES["Affiliate Program"], "affiliate"]
+  ["Affiliate Program", ROUTES["AffiliateProgram"], "affiliate"]
 ] as const;
 
 const account = [
-  ["My Account", ROUTES["My Account"], "contact"],
-  ["User Management", ROUTES["User Management"], "users"],
-  ["Payment Methods", ROUTES["Payment Methods"], "card"],
-  ["Security", ROUTES["Account Security"], "shield"]
+  ["My Account", ROUTES["ClientAccountDetails"], "contact"],
+  ["User Management", ROUTES["ClientUserManagement"], "users"],
+  ["Payment Methods", ROUTES["ClientPaymentMethods"], "card"],
+  ["Security", ROUTES["ClientAccountSecurity"], "shield"]
 ] as const;
 </script>
 
@@ -80,7 +80,7 @@ const account = [
       <span><Icon name="ticket" /></span>
       <strong>Need a hand?</strong>
       <p>Our hosting experts are available around the clock.</p>
-      <RouterLink :to="ROUTES['Support Tickets']">
+      <RouterLink :to="ROUTES['SupportTickets']">
         Get support <Icon name="arrow" :size="15" />
       </RouterLink>
     </div>
